@@ -48,3 +48,4 @@ This repo includes 3 beginner-friendly Python projects that helped me improve my
 ## 📸 How to Run
 1. Clone the repository
 ```bash
+https://github.com/Haripriya-G15272428/codealpha-tasks/tree/main/codealpha_tasks
