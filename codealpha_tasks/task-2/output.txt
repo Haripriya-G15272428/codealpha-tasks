@@ -1,0 +1,10 @@
+Enter stock name: Maggie
+Enter quantity: 500
+Stock not found
+Enter stock name: GOOG
+Enter quantity: 140
+
+Stock: GOOG
+Quantity: 140
+Price: 140
+Total Investment: 19600
